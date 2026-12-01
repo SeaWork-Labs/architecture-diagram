@@ -1,0 +1,25 @@
+{
+  "name": "architecture-diagram",
+  "version": "2.0.0",
+  "agent_created": true,
+  "license": "MIT",
+  "installedAt": 1780631626824,
+  "updatedAt": 1781000000000,
+  "source": "userImport",
+  "publishable": true,
+  "tags": ["diagram", "architecture", "drawio", "html", "svg", "tencent-style"],
+  "changelog": {
+    "2.0.0": [
+      "新增 drawio 双输出能力（HTML 预览 + drawio XML 编辑）",
+      "新增『颜色独占轨道 + 干线-枝线』布局原则",
+      "新增 references/drawio-cheatsheet.md 速查表",
+      "新增 references/iteration-playbook.md 老板红框迭代手册",
+      "新增 assets/templates/architecture-template.drawio drawio 模板",
+      "修订自检清单从 6 项扩展到 8 项",
+      "新增 7 条 v2 反面教材（来自智能体自进化平台案例）"
+    ],
+    "1.0.0": [
+      "初版：HTML/SVG 分层架构图，6 条自检铁律"
+    ]
+  }
+}
